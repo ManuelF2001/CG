@@ -1,0 +1,298 @@
+<world> <!-- a world can have a camera, a window definition, and a single group -->
+    <window width="1920" height="1080" />
+    <camera>
+		<position x="30" y="40" z="80" />
+		<lookAt x="0" y="0" z="0" />
+		<up x="0" y="1" z="0" />
+		<projection fov="60" near="1" far="1000" />
+    </camera>
+    <!-- SOLAR SYSTEM  -->
+    <group name="Solar System">
+    <!-- SUN  -->
+        <group name="Sun">
+			<!-- Sun -->
+			<models>
+				<model file="planet.3d"/>
+				<color r="255" g="217" b="0" />
+			</models>
+			<transform>
+				<scale x="6" y="6" z="6" />
+			</transform>
+		</group>
+		<!-- MERCURY -->
+		<group name="Mercury">
+            <models>
+                <model file="planet.3d" />
+				<color r="140" g="120" b="90" />
+            </models>
+            <transform>
+				<rotate angle="315.448965404684" x="0" y="1" z="0" />
+				<translate x="8.0" y="0" z="0" />
+				<scale x="0.08132333333333333" y="0.08132333333333333" z="0.08132333333333333" />
+		    </transform>
+        </group>
+        <!-- VENUS -->
+        <group name="Venus">
+            <models>
+                <model file="planet.3d" />
+				        <color r="232" g="194" b="166" />
+            </models>
+            <transform>
+				<rotate angle="95.98397779744857" x="0" y="1" z="0" />
+				<translate x="10.0" y="0" z="0" />
+				<scale x="0.20172666666666667" y="0.20172666666666667" z="0.20172666666666667" />
+			</transform>
+        </group>
+        <!-- EARTH + MOON -->
+        <group name="Earth">
+            <!-- EARTH -->
+            <models>
+                <model file="planet.3d" />
+                <color r="0" g="102" b="204" />
+            </models>
+            <transform>
+				<rotate angle="210.90527748924498" x="0" y="1" z="0" />
+				<translate x="14.0" y="0" z="0" />
+				<scale x="0.21236666666666668" y="0.21236666666666668" z="0.21236666666666668" />
+			</transform>
+			<!-- MOON -->
+            <group name="Moon">
+                <models>
+                    <model file="planet.3d" />
+                </models>
+                <transform>
+					<rotate angle="198.90841862839133" x="0" y="1" z="0" />
+					<translate x="4.978931903069932" y="0" z="0" />
+					<scale x="0.5454402762517657" y="0.5454402762517657" z="0.5454402762517657" />
+				</transform>
+            </group>
+        </group>
+        <!-- MARS + PHOBOS & DEIMOS -->
+        <group name="Mars">
+            <!-- MARS -->
+            <models>
+                <model file="planet.3d" />
+                <color r="204" g="77" b="25" />
+            </models>
+            <transform>
+				<rotate angle="182.23387401866665" x="0" y="1" z="0" />
+				<translate x="18.0" y="0" z="0" />
+				<scale x="0.11298333333333334" y="0.11298333333333334" z="0.11298333333333334" />
+			</transform>
+            <!-- PHOBOS -->
+            <group name="Phobos">
+                <models>
+                    <model file="planet.3d" />
+                </models>
+                <transform>
+					<rotate angle="283.5216588337235" x="0" y="1" z="0" />
+					<translate x="3.886407942384367" y="0" z="0" />
+					<scale x="0.006549638589762502" y="0.006549638589762502" z="0.006549638589762502" />
+				</transform>
+            </group>
+            <!-- DEIMOS -->
+            <group name="Deimos">
+                <models>
+                    <model file="planet.3d" />
+                </models>
+                <transform>
+					<rotate angle="226.7354340887023" x="0" y="1" z="0" />
+					<translate x="3.3323196704906" y="0" z="0" />
+					<scale x="0.0036583566897772533" y="0.0036583566897772533" z="0.0036583566897772533" />
+				</transform>
+            </group>
+        </group>
+        <!-- JUPITER -->
+        <group name="Jupiter">
+            <models>
+                <model file="planet.3d" />
+                <color r="217" g="179" b="128" />
+            </models>
+            <transform>
+				<rotate angle="250.5808841915822" x="0" y="1" z="0" />
+				<translate x="32.0" y="0" z="0" />
+				<scale x="2.3303666666666665" y="2.3303666666666665" z="2.3303666666666665" />
+			</transform>
+            <group name="Io">
+				<!-- Io -->
+				<models>
+					<model file="moon.3d" />
+				</models>
+				<transform>
+					<rotate angle="16.643912342918373" x="0" y="1" z="0" />
+					<translate x="3.3910878212208786" y="0" z="0" />
+					<scale x="0.05211197093447383" y="0.05211197093447383" z="0.05211197093447383" />
+				</transform>
+			</group>
+			<group name="Europa">
+				<!-- Europa -->
+				<models>
+					<model file="moon.3d" />
+				</models>
+				<transform>
+					<rotate angle="287.6171616649422" x="0" y="1" z="0" />
+					<translate x="3.666772254097408" y="0" z="0" />
+					<scale x="0.04465105634306476" y="0.04465105634306476" z="0.04465105634306476" />
+				</transform>
+			</group>
+			<group name="Ganymede">
+				<!-- Ganymede -->
+				<models>
+					<model file="moon.3d"/>
+				</models>
+				<transform>
+					<rotate angle="75.25818308558812" x="0" y="1" z="0" />
+					<translate x="4.618684905388892" y="0" z="0" />
+					<scale x="0.07527284690535109" y="0.07527284690535109" z="0.07527284690535109" />
+				</transform>
+			</group>
+			<group name="Callisto">
+				<!-- Callisto -->
+				<models>
+					<model file="moon.3d" />
+				</models>
+				<transform>
+					<rotate angle="260.80933802309863" x="0" y="1" z="0" />
+					<translate x="3.9381703346406307" y="0" z="0" />
+					<scale x="0.06895338358770438" y="0.06895338358770438" z="0.06895338358770438" />
+				</transform>
+			</group>
+        </group>
+        <!-- SATURN + RING -->
+        <group name="Saturn">
+            <!-- SATURN -->
+            <models>
+                <model file="planet.3d" />
+              <color r="230" g="206" b="158" />
+            </models>
+            <transform>
+				<rotate angle="223.8960172974249" x="0" y="1" z="0" />
+				<translate x="54.0" y="0" z="0" />
+				<scale x="1.9410666666666667" y="1.9410666666666667" z="1.9410666666666667" />
+			</transform>
+            <!--RING -->
+            <group name="ring">
+                <models>
+                    <model file="saturn_ring.3d" />
+                </models>
+                <transform>
+					<rotate angle="35" x="1" y="0" z="0" />
+					<scale x="2" y="0" z="2" />
+				</transform>
+            </group>
+            <group name="Mimas">
+				<!-- Mimas -->
+				<models>
+					<model file="moon.3d"/>
+				</models>
+				<transform>
+					<rotate angle="286.6435510209717" x="0" y="1" z="0" />
+					<translate x="4.220843687150151" y="0" z="0" />
+					<scale x="0.006807253743646105" y="0.006807253743646105" z="0.006807253743646105" />
+				</transform>
+			</group>
+			<group name="Enceladus">
+				<!-- Enceladus -->
+				<models>
+					<model file="moon.3d" />
+				</models>
+				<transform>
+					<rotate angle="281.1618586510492" x="0" y="1" z="0" />
+					<translate x="3.2610868171703054" y="0" z="0" />
+					<scale x="0.008658469569995879" y="0.008658469569995879" z="0.008658469569995879" />
+				</transform>
+			</group>
+			<group name="Tethys">
+				<!-- Tethys -->
+				<models>
+					<model file="moon.3d"/>
+				</models>
+				<transform>
+					<rotate angle="93.64360072338971" x="0" y="1" z="0" />
+					<translate x="4.575838870685253" y="0" z="0" />
+					<scale x="0.018306086000824288" y="0.018306086000824288" z="0.018306086000824288" />
+				</transform>
+			</group>
+			<group name="Titan">
+				<!-- Titan -->
+				<models>
+					<model file="moon.3d"/>
+				</models>
+				<transform>
+					<rotate angle="334.358665742152" x="0" y="1" z="0" />
+					<translate x="3.0748966947230287" y="0" z="0" />
+					<scale x="0.08843007281219947" y="0.08843007281219947" z="0.08843007281219947" />
+				</transform>
+			</group>
+		</group>
+		<!-- URANUS -->
+        <group name="Uranus">
+            <models>
+                <model file="planet.3d" />
+                <color r="128" g="232" b="232" />
+            </models>
+            <transform>
+				<rotate angle="318.39808179300826" x="0" y="1" z="0" />
+				<translate x="104.0" y="0" z="0" />
+				<scale x="0.8454" y="0.8454" z="0.8454" />
+			</transform>
+			<group name="Titania">
+				<!-- Titania -->
+				<models>
+					<model file="moon.3d"/>
+				</models>
+				<transform>
+					<rotate angle="0.923881287858701" x="0" y="1" z="0" />
+					<translate x="3.219096921529814" y="0" z="0" />
+					<scale x="0.062211182083431904" y="0.062211182083431904" z="0.062211182083431904" />
+				</transform>
+			</group>
+        </group>
+        <!-- NEPTUNE -->
+        <group name="Neptune">
+            <models>
+                <model file="planet.3d" />
+                <color r="77" g="77" b="204" />
+            </models>
+            <transform>
+				<rotate angle="182.7553546363157" x="0" y="1" z="0" />
+				<translate x="158.0" y="0" z="0" />
+				<scale x="0.8220666666666666" y="0.8220666666666666" z="0.8220666666666666" />
+			</transform>
+            <group name="Triton">
+				<!-- Triton -->
+				<models>
+					<model file="moon.3d"/>
+				</models>
+				<transform>
+					<rotate angle="11.245089817748006" x="0" y="1" z="0" />
+					<translate x="4.8002005569908475" y="0" z="0" />
+					<scale x="0.10975589976482039" y="0.10975589976482039" z="0.10975589976482039" />
+				</transform>
+			</group>
+        </group>
+        <!-- PLUTO -->
+        <group name="Pluto">
+            <models>
+                <model file="planet.3d" />
+                <color r="170" g="160" b="145" />
+            </models>
+            <transform>
+				<rotate angle="3.158808471488861" x="0" y="1" z="0" />
+				<translate x="186.0" y="0" z="0" />
+				<scale x="0.03961" y="0.03961" z="0.03961" />
+            </transform>
+            <group name="Charon">
+				<!-- Charon -->
+				<models>
+					<model file="moon.3d"/>
+				</models>
+				<transform>
+					<rotate angle="141.6429178192776" x="0" y="1" z="0" />
+					<translate x="3.9069628126368725" y="0" z="0" />
+					<scale x="1.0159050744761424" y="1.0159050744761424" z="1.0159050744761424" />
+				</transform>
+			</group>
+        </group>
+    </group>
+</world>
